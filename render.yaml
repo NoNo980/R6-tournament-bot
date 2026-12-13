@@ -1,0 +1,10 @@
+services:
+  - type: worker
+    name: the-r6-tournament
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    disk:
+      name: tournament-data
+      mountPath: /data
+      sizeGB: 1
